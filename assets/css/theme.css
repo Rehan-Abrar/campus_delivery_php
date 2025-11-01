@@ -1,1 +1,89 @@
-/* Theme CSS */ 
+/* Campus Delivery System - Theme Colors */
+/* Green & White Theme */
+
+:root {
+    --primary-green: #28a745;
+    --primary-green-dark: #218838;
+    --primary-green-light: #34ce57;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+    --dark: #343a40;
+}
+
+/* Primary Button Customization */
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background-color: var(--primary-green-dark);
+    border-color: var(--primary-green-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-outline-success {
+    color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+/* Navbar Customization */
+.bg-success {
+    background-color: var(--primary-green) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--light-bg);
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+}
+
+/* Card Hover Effects */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Colors */
+.text-success {
+    color: var(--primary-green) !important;
+}
+
+/* Badge Customization */
+.badge.bg-success {
+    background-color: var(--primary-green) !important;
+}
+
+/* Link Colors */
+a {
+    color: var(--primary-green);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--primary-green-dark);
+}
+
+/* Alert Customization */
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.1);
+    border-color: var(--primary-green);
+    color: var(--primary-green-dark);
+}
+ 
