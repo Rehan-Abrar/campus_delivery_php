@@ -1,0 +1,1 @@
+"<?php // Vendor products page ?>" 

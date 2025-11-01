@@ -1,0 +1,1 @@
+"<?php // Vendor dashboard ?>" 
